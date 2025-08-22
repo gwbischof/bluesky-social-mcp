@@ -1,4 +1,5 @@
 # Bluesky Social MCP
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/gwbischof/bluesky-social-mcp)](https://archestra.ai/mcp-catalog/gwbischof__bluesky-social-mcp)
 
 An MCP server for interacting with the Bluesky social network via the [atproto](https://github.com/MarshalX/atproto) client.
 
