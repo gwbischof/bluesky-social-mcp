@@ -2,6 +2,10 @@
 
 An MCP server for interacting with the Bluesky social network via the [atproto](https://github.com/MarshalX/atproto) client.
 
+<a href="https://glama.ai/mcp/servers/@gwbischof/bluesky-social-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@gwbischof/bluesky-social-mcp/badge" alt="Bluesky Social MCP server" />
+</a>
+
 :wave: Leave an issue if you have any problems running this MCP. I should be able to push out fixes pretty quickly.
 
 ## Quick Start
