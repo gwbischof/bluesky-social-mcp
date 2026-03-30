@@ -26,6 +26,10 @@ Add the following to your MCP config file (Note that the version is pinned):
 ```
 - For security reasons, I think its best to keep it pinned and manually change your config to update the version.
   
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/gwbischof-bluesky-social-mcp).
+
 ## Tool Status
 All tools have been implemented and tested ✅
 
