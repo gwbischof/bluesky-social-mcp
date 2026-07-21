@@ -1092,7 +1092,7 @@ def get_bluesky_tools_info() -> Dict:
 
 def main():
     """Main entry point for the script."""
-    # Stdio is prefered for local execution.
+    # Stdio is preferred for local execution.
     mcp.run(transport="stdio")
 
 
